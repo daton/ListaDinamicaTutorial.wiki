@@ -13,3 +13,5 @@ Generamos el modelo (Usuario en este caso) y generamos un layout de tipo usuario
 ## Generamos la DetallesActivity y el codigo de la MainActivity
 Aqui vamos a introducir los detalles y enlazarlos a la MainActivity
 
+## Preparamos el DetallesActivity para mostrar los detalles del cliqueado
+
